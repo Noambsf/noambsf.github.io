@@ -220,9 +220,9 @@
             
             <section id="about">
                 <h3>About Me</h3>
-                <p>I am a graduate researcher in Computer Science at Keio University (<a href="http://www.hvrl.ics.keio.ac.jp/HVRL">HVRL</a>) and Ecole Centrale de Nantes, with a theoretical ML foundation from PSL University (<a href="https://www.masteriasd.eu/en/">M2 IASD</a>). My research interests lie in computer vision, particularly learning task-relevant visual representations that generalize across diverse data distributions under limited supervision.
-
-                I am especially interested in self- and semi-supervised learning and domain generalization, with a growing focus on biomedical imaging. My current research includes particle picking in cryo-electron microscopy, while my previous work has explored robust visual perception, monocular 3D reconstruction, and low-light image enhancement.</p>
+                <p>I am a graduate researcher in Computer Science at Keio University (<a href="http://www.hvrl.ics.keio.ac.jp/HVRL">HVRL</a>) and Ecole Centrale de Nantes, with a theoretical ML foundation from PSL University (<a href="https://www.masteriasd.eu/en/">M2 IASD</a>). My research focuses on Computer Vision with
+                a particular interest for biomedical and biological imaging applications. Specifically, I am interested in how to learn task-relevant visual representations that generalize across diverse data distributions under limited supervision. I am especially interested in self- and semi-supervised learning and domain generalization. 
+                My current research includes particle picking in cryo-electron microscopy, while my previous work has explored robust visual perception, monocular 3D reconstruction, and low-light image enhancement.</p>
                 <a href="BOUSSOUF_Noam_academic_CV.pdf" class="btn-download"><i class="fas fa-file-pdf"></i> CV</a>
             </section>
 
@@ -294,7 +294,7 @@
                     </div>
                 </div>
             </section>
-
+            
             <section id="experience">
                 <h3>Research Experience</h3>
             
@@ -302,46 +302,54 @@
                 <div class="timeline-item">
                     <h4>Graduate Research Assistant</h4>
                     <div class="meta">
-                        Keio University (HVRL) | Oct 2025 - Present
+                        Keio University (HVRL) | Oct 2025 - Present | Yokohama, Japan
+                        <br>
+                        Advisor: Prof. Hideo Saito
                     </div>
             
                     <p>
-                        <strong>Cryo-EM Particle Picking (Master's Thesis):</strong>
-                        Investigating deep unsupervised and semi-supervised learning
-                        methods for particle picking in cryo-electron microscopy.
-                        The project addresses the challenges of extreme image noise,
-                        limited expert annotations, and generalization across diverse
-                        datasets.
+                        <strong>Cryo-EM Particle Picking (co-supervised by Prof. Min Xu, CMU):</strong>
+                        Investigating data-efficient and robust particle picking in cryo-electron
+                        microscopy micrographs, where low signal-to-noise ratios, conformational
+                        heterogeneity, and scarce expert annotations hinder macromolecule
+                        identification. Exploring self-supervised pre-training on unlabeled
+                        micrographs followed by semi-supervised adaptation.
                     </p>
                     <div class="tag-container">
                         <span class="tag">Biomedical Imaging</span>
                         <span class="tag">Representation Learning</span>
-                        <span class="tag">Unsupervised Learning</span>
+                        <span class="tag">Self-Supervised Learning</span>
                         <span class="tag">Semi-Supervised Learning</span>
                     </div>
             
                     <p>
                         <strong><a href="https://noambsf.github.io/Volley3D/">
-                            Volley3D</a> (First-Author Manuscript):</strong>
-                        Developed a framework for 3D volleyball-scene reconstruction
-                        from monocular broadcast footage without 3D supervision.
-                        Combined jump-aware player kinematics with 2D-to-3D ball
-                        trajectory reconstruction using TCN-based segmentation,
-                        collision matching, and a physics-based solver.
+                            Volley3D</a> (First-Author Preprint):</strong>
+                        Developed a framework for 3D volleyball sequence reconstruction
+                        from monocular broadcast footage without 3D supervision. The framework
+                        combines physics-informed jump modeling for player trajectories with
+                        a context-aware 2D-to-3D ball trajectory lifting method grounded in
+                        reconstructed player kinematics. For ball reconstruction, introduced
+                        a sub-trajectory segmentation network, a training-free collision-matching
+                        algorithm, and a player-anchored aerodynamic solver.
                     </p>
                     <div class="tag-container">
                         <span class="tag">Monocular 3D Reconstruction</span>
                         <span class="tag">Physics-Informed Modeling</span>
                         <span class="tag">3D Scene Understanding</span>
+                        <span class="tag">Spatiotemporal Modeling</span>
                     </div>
             
                     <p>
                         <strong><a href="https://noambsf.github.io/PoseConvSpot/">
-                            PoseConvSpot</a> (Accepted for Oral Presentation at ACM MMSports 2026):</strong>
-                        Designed a pose-only spatiotemporal regression architecture
-                        using Strip Pooling, GRU, and Soft Gamma Loss for precise
-                        jump-event spotting. Improved mAP@3 by 14.1% under cross-arena
-                        evaluation compared with state-of-the-art RGB-based baselines.
+                            PoseConvSpot</a> (First-Author Paper; orally presented at ACM MMSports 2026):</strong>
+                        Developed a pose-only regression architecture for frame-precise
+                        jump-event spotting, combining Strip Pooling, GRU-based temporal
+                        modeling, and a novel continuous temporal regression loss.
+                        Matched state-of-the-art RGB-based methods on jump-event benchmarks,
+                        while improving mAP@3 by 14.1% on unseen courts and by 12.5% in
+                        low-data settings using 10× less training data. Served as Session
+                        Chair at the workshop.
                     </p>
                     <div class="tag-container">
                         <span class="tag">Precise Event Spotting</span>
@@ -359,17 +367,19 @@
                     </div>
             
                     <p>
-                        Investigated unsupervised image-to-image translation to synthesize
-                        nighttime training data from daytime imagery, addressing data
-                        scarcity in low-light vision. Enhanced CycleGAN with DINO-based
-                        structural priors to preserve scene structure during domain
-                        translation, alongside an RGB-to-RAW unprocessing pipeline.
+                        Established a benchmark for RAW-to-RAW and RGB-to-RGB domain
+                        translation, evaluating transfer across low-level image denoising
+                        and high-level object detection tasks.
                     </p>
             
                     <p>
-                        Designed a dual-task evaluation protocol assessing synthetic
-                        domain transfer for both low-level image restoration
-                        (denoising metrics) and high-level perception (object detection mAP).
+                        Investigated unsupervised image-to-image translation to bridge the
+                        daytime-to-nighttime domain gap for low-light vision tasks.
+                        Developed a CycleGAN-based training objective that relaxes strict
+                        pixel-wise cycle consistency while preserving structural similarity
+                        through DINO-based self-similarity priors. The proposed approach
+                        narrowed the nighttime domain gap for object detection and improved
+                        few-shot denoising.
                     </p>
             
                     <div class="tag-container">
@@ -384,49 +394,48 @@
             
                 <!-- CEA LIST -->
                 <div class="timeline-item">
-                    <h4>Computer Vision Research Intern</h4>
+                    <h4>Computer Vision Research Intern (LVA Lab)</h4>
                     <div class="meta">
-                        CEA LIST, Université Paris-Saclay | Apr 2024 - Aug 2024 |
-                        Palaiseau, France
+                        CEA LIST, Université Paris-Saclay | Apr 2024 - Aug 2024 | Palaiseau, France
                     </div>
             
                     <p>
-                        Investigated monocular 3D reconstruction of volleyball scenes
-                        from uncalibrated broadcast footage, combining player tracking,
-                        3D human pose estimation, and kinematic modeling.
+                        Investigated 3D reconstruction of volleyball scenes from uncalibrated
+                        monocular broadcast footage without 3D supervision, addressing
+                        challenges arising from airborne players and dense player interactions.
                     </p>
             
                     <p>
-                        Developed an initial physics-informed approach to handling
-                        jump-related ambiguities, laying the groundwork for subsequent
-                        research on pose-based jump-event spotting.
+                        Developed a jump-handling strategy coupling temporal action localization
+                        for takeoff and landing estimation with ballistic interpolation, enabling
+                        the reconstruction of airborne player trajectories.
                     </p>
             
                     <div class="tag-container">
                         <span class="tag">Monocular 3D Reconstruction</span>
+                        <span class="tag">Temporal Action Localization</span>
                         <span class="tag">Human Pose Estimation</span>
                         <span class="tag">Multi-Object Tracking</span>
                         <span class="tag">Camera Calibration</span>
-                        <span class="tag">Temporal Action Localization</span>
                     </div>
                 </div>
             
                 <!-- Nantes University Hospital -->
                 <div class="timeline-item">
-                    <h4>Machine Learning Research Project</h4>
+                    <h4>Clinical Machine Learning Research Project</h4>
                     <div class="meta">
-                        Nantes University Hospital (CHU de Nantes) |
-                        Oct 2023 - Mar 2024 | Nantes, France
+                        Nantes University Hospital (CHU de Nantes) | Oct 2023 - Mar 2024 | Nantes, France
                     </div>
             
                     <p>
-                        Contributed to a clinical machine learning project predicting
-                        lung transplant rejection from patient data, assisting a doctoral researcher.
+                        Contributed to a clinical machine learning research project aimed
+                        at predicting lung-graft rejection from longitudinal patient data.
                     </p>
             
                     <div class="tag-container">
                         <span class="tag">Clinical Machine Learning</span>
-                        <span class="tag">Medical Data Analysis</span>
+                        <span class="tag">Longitudinal Patient Data</span>
+                        <span class="tag">Healthcare</span>
                     </div>
                 </div>
             </section>
